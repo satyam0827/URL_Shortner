@@ -7,12 +7,14 @@ const UrlForm = () => {
   const [shortUrl, setShortUrl] = useState("");
   const [loading, setLoading] = useState(false);
 
+  const apiBaseUrl = import.meta.env.VITE_API_BASE_URL || "http://localhost:5000";
+
   const handleSubmit = async () => {
     if (!longUrl) return alert("Enter a URL");
 
     try {
       setLoading(true);
-      const res = await axios.post("http://localhost:5000/shorten", {
+      const res = await axios.post(`${apiBaseUrl}/shorten`, {
         longUrl
       });
       setShortUrl(res.data.shortUrl);
