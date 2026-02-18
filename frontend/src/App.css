@@ -1,0 +1,23 @@
+body{
+  background-color: rgb(23, 22, 22);
+}
+input{
+  padding: 5px;
+  min-width: 500px;
+}
+
+
+h2{
+  color:white;
+  font-size: xx-large;
+}
+button{
+  padding: 5px;
+  cursor: pointer;
+}
+#btn{
+   margin-left: 10px;
+}
+a{
+  text-decoration: none;
+}
